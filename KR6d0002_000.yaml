@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0002/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 正法華經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0263.xml
+    old_id: T09n0263
+hash: sha256:6d1274c8a589e60e5c2422cad2aafce6baa82db2aa4736e4de2116053987fcda
